@@ -1,0 +1,28 @@
+This project is a resume analysis tool
+
+Reads PDF resumes from a folder.
+Cleans and splits text into chunks.
+Uses LLM to extract candidate details like name, skills, experience, and matching rate.
+Supports parallel processing for faster analysis of multiple resumes.
+
+
+PDF Resumes
+      ↓
+Text Extraction (PdfReader)
+      ↓
+Text Cleaning & Chunking (CharacterTextSplitter)
+      ↓
+Groq LLM Analysis (GroqClient)
+      ↓
+JSON Output (ResumeFilter)
+      ↓
+Parallel Processing for multiple resumes
+
+
+Requirements:
+pip install asyncio pypdf langchain openai
+
+
+export GROQ_API_KEY="your_key_here"  # Linux/macOS
+setx GROQ_API_KEY "your_key_here"    # Windows
+

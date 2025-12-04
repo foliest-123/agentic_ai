@@ -1,0 +1,18 @@
+RAG-Based Web Scraper Agent – Summary
+
+Purpose:
+    Automates research by generating queries, scraping websites, storing content in a vector database, and producing Retrieval-Augmented Generation (RAG) reports including technical research, architecture plans, and alternative comparisons.
+
+Feature Request
+      ↓
+Query Generator (LLM - Groq)
+      ↓
+Web Scraper (For now static need to implement dynamically for dynamic prompts)
+      ↓
+ChromaDB Vector Store
+      ↓
+RAG Report Generator (LLM - Groq)
+      ↓
+Output Report
+
+
